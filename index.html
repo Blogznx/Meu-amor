@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <meta name="theme-color" content="#07140d" />
+
+  <title>Raiane</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div
+    class="hearts-container"
+    id="heartsContainer"
+  ></div>
+
+  <main class="page">
+    <section class="phone">
+
+      <div class="status-bar">
+        <span>9:41</span>
+
+        <div class="status-icons">
+          <span>▮▮▮</span>
+          <span>◔</span>
+          <span>▭</span>
+        </div>
+      </div>
+
+      <section class="hero">
+        <div class="hero-glow"></div>
+
+        <img
+          class="cover"
+          src="assets/capa.jpg"
+          alt="Foto principal do casal"
+        />
+
+        <p class="eyebrow">
+          PLAYLIST PÚBLICA
+        </p>
+
+        <h1>
+        Raiane
+        </h1>
+
+        <p class="intro">
+          Você é meu motivo de sorrir e minha escolha todos os dias. Te amo, minha princesa! ❤️.
+        </p>
+
+        <div class="stats">
+          <div>
+            <strong>1</strong>
+            <span>playlist</span>
+          </div>
+
+          <div>
+            <strong id="contador">
+              Calculando...
+            </strong>
+
+            <span>juntos</span>
+          </div>
+
+          <div>
+            <strong>4</strong>
+            <span>Fotos
+            </span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button
+            class="play-button"
+            id="playButton"
+            aria-label="Tocar música"
+          >
+            <span id="playIcon">▶</span>
+          </button>
+
+          <button
+            class="icon-button heart"
+            id="heartButton"
+            aria-label="Curtir"
+          >
+            ♥
+          </button>
+
+          <button
+            class="icon-button"
+            id="textButton"
+            aria-label="Abrir texto"
+          >
+            ✉
+          </button>
+
+          <button
+            class="icon-button"
+            id="moreButton"
+            aria-label="Mais opções"
+          >
+            •••
+          </button>
+        </div>
+
+        <div class="music-progress">
+          <span id="tempoAtual">
+            0:00
+          </span>
+
+          <input
+            type="range"
+            id="barraMusica"
+            min="0"
+            max="100"
+            value="0"
+            aria-label="Progresso da música"
+          />
+
+          <span id="duracaoMusica">
+            0:00
+          </span>
+        </div>
+      </section>
+
+      <section class="memories">
+
+        <article class="card">
+          <img
+            class="memory-photo"
+            src="assets/memoria1.jpg"
+            alt="Memória número 1"
+          />
+
+          <h2>R</h2>
+
+          <p>
+            ❤️ Raiane
+          </p>
+
+          <small>
+            2026 • Single
+          </small>
+        </article>
+
+        <article class="card">
+          <img
+            class="memory-photo"
+            src="assets/memoria2.jpg"
+            alt="Memória número 2"
+          />
+
+          <h2>❤️</h2>
+
+          <p>
+          ❤️ Raiane
+          </p>
+
+          <small>
+            2026 • Single
+          </small>
+        </article>
+
+        <article class="card">
+          <img
+            class="memory-photo"
+            src="assets/memoria3.jpg"
+            alt="Memória número 3"
+          />
+
+          <h2>❤️</h2>
+
+          <p>
+            ❤️ Raiane
+          </p>
+
+          <small>
+            2026 • Single
+          </small>
+        </article>
+
+        <article class="card">
+          <img
+            class="memory-photo"
+            src="assets/memoria4.jpg"
+            alt="Memória número 4"
+          />
+
+          <h2>R</h2>
+
+          <p>
+            ❤️ Raiane
+          </p>
+
+          <small>
+            2026 • Single
+          </small>
+        </article>
+
+      </section>
+
+      <button
+        class="open-letter"
+        id="openLetter"
+      >
+        Texto para meu amor
+      </button>
+
+      <audio
+        id="music"
+        preload="metadata"
+      >
+        <source
+          src="assets/musica.mp3"
+          type="audio/mpeg"
+        />
+      </audio>
+
+    </section>
+  </main>
+
+  <div
+    class="modal hidden"
+    id="letterModal"
+    aria-hidden="true"
+  >
+    <div
+      class="modal-overlay"
+      id="modalOverlay"
+    ></div>
+
+    <article
+      class="modal-content"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="letterTitle"
+    >
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">
+            PARA RAIANE
+          </p>
+
+          <h2 id="letterTitle">
+            Eu te amo, ou melhor, eu te vivo 🤍
+          </h2>
+        </div>
+
+        <button
+          class="close-button"
+          id="closeModal"
+          aria-label="Fechar texto"
+        >
+          ×
+        </button>
+      </div>
+
+      <div
+        class="letter-text"
+        id="letterText"
+      >
+       
+<p>
+  Raiane, eu queria que você soubesse o quanto eu te amo e o quanto você é importante pra mim. Sério, às vezes eu fico pensando em como uma menina consegue mexer tanto comigo assim. Você chegou na minha vida e, sem perceber, foi conquistando meu coração de um jeito que eu nem sei explicar. Hoje, você é uma das pessoas que eu mais quero ter por perto.
+</p>
+
+<p>
+  Eu gosto muito de você, de verdade. Gosto do seu jeito, das suas mensagens, das suas brincadeiras, do seu sorriso e até das suas manias. Qualquer coisinha sua já consegue me deixar feliz, e às vezes eu fico todo bobo só de ver uma mensagem sua chegando. Pode parecer besteira, mas são esses pequenos detalhes que me fazem gostar cada vez mais de você.
+</p>
+
+<p>
+  Eu queria muito que tudo entre a gente desse certo, de coração mesmo. Não quero que a gente seja só uma coisa passageira, quero que a nossa história seja diferente. Quero poder olhar pra trás daqui a um tempo e pensar que valeu a pena cada esforço, cada conversa e cada momento que a gente passou junto.
+</p>
+
+<p>
+  Eu sei que a gente pode acabar brigando às vezes, ficar com ciúmes, se desentender ou até ficar meio estranho um com o outro, mas eu não quero que essas coisas sejam motivos pra gente desistir. Quero que a gente converse, se entenda e resolva tudo juntos, porque eu não quero perder alguém tão especial como você por coisas que poderiam ser resolvidas.
+</p>
+
+<p>
+  Você não tem noção do quanto eu queria te dar um abraço bem apertado e ficar ali com você por um tempão. Queria poder te olhar e falar pessoalmente o quanto você é linda e o quanto eu sou apaixonado por você. Queria estar com você nos dias bons, mas principalmente nos dias ruins, pra te lembrar que você não está sozinha.
+</p>
+
+<p>
+  Eu quero ser aquele menino que te faz sorrir quando você está triste, que te manda mensagem só pra saber como foi seu dia e que demonstra que gosta de você sem ter vergonha nenhuma. Quero te dar carinho, atenção e fazer você se sentir especial, porque é exatamente isso que você é pra mim.
+</p>
+
+<p>
+  Sabe, eu não quero uma menina perfeita, até porque ninguém é perfeito. Eu quero você, com seu jeitinho, suas qualidades, seus defeitos e suas manias. Não quero que você precise mudar quem é pra me agradar, porque foi justamente o seu jeito de ser que me fez gostar tanto de você.
+</p>
+
+<p>
+  Às vezes eu fico imaginando nós dois juntos, vivendo vários momentos, dando risada por coisas idiotas, fazendo brincadeiras, conversando até tarde e criando memórias que a gente nunca vai esquecer. Pode parecer coisa de emocionado, mas eu realmente queria viver tudo isso com você.
+</p>
+
+<p>
+  Eu tenho meus defeitos e sei que às vezes posso falar alguma coisa errada ou acabar fazendo algo que te deixe chateada, mas quero que você saiba que nunca vai ser minha intenção te machucar. Eu quero aprender com meus erros e melhorar cada vez mais, porque você merece ser tratada com muito amor e carinho.
+</p>
+
+<p>
+  Não quero que você fique pensando que eu vou deixar de gostar de você por qualquer coisinha. Meu sentimento por você é verdadeiro, e eu quero demonstrar isso não só falando, mas também nas minhas atitudes. Quero que você tenha confiança em mim e nunca precise ficar se perguntando se eu realmente gosto de você.
+</p>
+
+<p>
+  Você é muito especial pra mim, Raiane, e eu espero que nunca esqueça disso. Mesmo nos dias em que eu não souber direito o que falar, pode ter certeza de que meu carinho por você continua aqui. Às vezes eu posso ser meio bobo, meio besta e até emocionado demais, mas é porque você realmente mexe comigo.
+</p>
+
+<p>
+  Eu queria muito que você fosse a menina com quem eu pudesse compartilhar várias fases da minha vida. Quero viver momentos incríveis com você, fazer você rir até a barriga doer, te dar vários abraços e aproveitar cada oportunidade de estar pertinho de você. Não preciso de coisas caras ou momentos perfeitos, só preciso que sejam momentos com você.
+</p>
+
+<p>
+  E, por favor, nunca pense que você é pouca coisa pra mim, porque você significa muito. Eu gosto de você mais do que consigo demonstrar por mensagens, e queria que você pudesse enxergar pelo menos um pouquinho do tamanho desse sentimento. Você merece ser amada, cuidada e valorizada, e eu quero muito poder fazer isso.
+</p>
+
+<p>
+  Enfim, Raiane, eu te amo muito, minha menina. Eu espero de verdade que tudo entre nós dê certo, que a gente consiga superar qualquer dificuldade e que nunca falte vontade de ficar um com o outro. Não quero desistir da gente, quero fazer dar certo, quero você feliz e quero ser feliz ao seu lado. Se depender de mim, ainda vamos viver muitas coisas lindas juntos. ❤️
+</p>
+
+        </p>
+      </div>
+    </article>
+  </div>
+
+  <div
+    class="photo-modal hidden"
+    id="photoModal"
+  >
+    <div
+      class="photo-overlay"
+      id="photoOverlay"
+    ></div>
+
+    <div class="photo-content">
+      <button
+        class="photo-close"
+        id="photoClose"
+        aria-label="Fechar foto"
+      >
+        ×
+      </button>
+
+      <img
+        id="photoExpanded"
+        src=""
+        alt="Foto ampliada"
+      />
+
+      <p id="photoCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
